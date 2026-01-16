@@ -1,0 +1,1720 @@
+{
+  "empleados": [
+    {
+      "id": "emp_1",
+      "nombre": "Norberto",
+      "apellido": "Sacristán",
+      "avatar": "https://placekitten.com/501/223",
+      "email": "ncastro@example.org",
+      "rol": "Jefe de RRHH",
+      "equipos": [
+        "RRHH"
+      ],
+      "proyectos": [],
+      "departamento": "RRHH",
+      "relaciones": []
+    },
+    {
+      "id": "emp_2",
+      "nombre": "Carlos",
+      "apellido": "Mendoza",
+      "avatar": "https://placekitten.com/396/938",
+      "email": "tpriego@example.org",
+      "rol": "Analista Senior de RRHH",
+      "equipos": [
+        "RRHH"
+      ],
+      "proyectos": [],
+      "departamento": "RRHH",
+      "relaciones": [
+        {
+          "id_empleado": "emp_24",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No informa los avances en las dailys...."
+        }
+      ]
+    },
+    {
+      "id": "emp_3",
+      "nombre": "Felix",
+      "apellido": "Llobet",
+      "avatar": "https://picsum.photos/636/238",
+      "email": "fortunato41@example.com",
+      "rol": "Analista de RRHH",
+      "equipos": [
+        "RRHH"
+      ],
+      "proyectos": [],
+      "departamento": "RRHH",
+      "relaciones": []
+    },
+    {
+      "id": "emp_4",
+      "nombre": "Carlos",
+      "apellido": "Rocamora",
+      "avatar": "https://dummyimage.com/693x964",
+      "email": "encarnamoraleda@example.org",
+      "rol": "Analista de RRHH",
+      "equipos": [
+        "RRHH"
+      ],
+      "proyectos": [],
+      "departamento": "RRHH",
+      "relaciones": []
+    },
+    {
+      "id": "emp_5",
+      "nombre": "Dulce",
+      "apellido": "Cerezo",
+      "avatar": "https://dummyimage.com/51x743",
+      "email": "jacintocasanova@example.net",
+      "rol": "Especialista en Clima Laboral",
+      "equipos": [
+        "RRHH"
+      ],
+      "proyectos": [],
+      "departamento": "RRHH",
+      "relaciones": [
+        {
+          "id_empleado": "emp_47",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Cambia decisiones sin consultar al equip..."
+        }
+      ]
+    },
+    {
+      "id": "emp_6",
+      "nombre": "Nando",
+      "apellido": "Garmendia",
+      "avatar": "https://picsum.photos/858/707",
+      "email": "dalilaandreu@example.org",
+      "rol": "Scrum Master",
+      "equipos": [
+        "Equipo_1",
+        "EquipoExtra_3"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": [
+        {
+          "id_empleado": "emp_9",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_7",
+      "nombre": "Guiomar",
+      "apellido": "Atienza",
+      "avatar": "https://picsum.photos/1004/602",
+      "email": "tatiana10@example.com",
+      "rol": "Product Owner",
+      "equipos": [
+        "Equipo_1",
+        "EquipoExtra_5"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": [
+        {
+          "id_empleado": "emp_8",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_10",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_11",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_8",
+      "nombre": "Imelda",
+      "apellido": "Rico",
+      "avatar": "https://dummyimage.com/787x125",
+      "email": "luciano55@example.com",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_1",
+        "EquipoExtra_4"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": [
+        {
+          "id_empleado": "emp_12",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_9",
+      "nombre": "Raúl",
+      "apellido": "Pedrosa",
+      "avatar": "https://picsum.photos/548/478",
+      "email": "xchamorro@example.org",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_1",
+        "EquipoExtra_3"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": [
+        {
+          "id_empleado": "emp_13",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_14",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_6",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_13",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_10",
+      "nombre": "Saturnina",
+      "apellido": "Gracia",
+      "avatar": "https://dummyimage.com/932x103",
+      "email": "tomasvalero@example.org",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_1"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": [
+        {
+          "id_empleado": "emp_13",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_11",
+      "nombre": "Liliana",
+      "apellido": "Vilar",
+      "avatar": "https://picsum.photos/968/224",
+      "email": "alberdimariana@example.org",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_1",
+        "EquipoExtra_2"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": [
+        {
+          "id_empleado": "emp_14",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_34",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_9",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - El PO modifica prioridades sin consultar..."
+        }
+      ]
+    },
+    {
+      "id": "emp_12",
+      "nombre": "Marcos",
+      "apellido": "Sanabria",
+      "avatar": "https://dummyimage.com/112x813",
+      "email": "abilio30@example.org",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_1",
+        "EquipoExtra_3"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": []
+    },
+    {
+      "id": "emp_13",
+      "nombre": "Ainoa",
+      "apellido": "Montes",
+      "avatar": "https://placekitten.com/353/639",
+      "email": "lalochico@example.com",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_1",
+        "EquipoExtra_3"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": [
+        {
+          "id_empleado": "emp_12",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_14",
+      "nombre": "Alex",
+      "apellido": "Badía",
+      "avatar": "https://picsum.photos/827/505",
+      "email": "anibalarrieta@example.net",
+      "rol": "UX Designer",
+      "equipos": [
+        "Equipo_1",
+        "EquipoExtra_5"
+      ],
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "departamento": "Depto_1",
+      "relaciones": [
+        {
+          "id_empleado": "emp_7",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Realiza insinuaciones fuera de lugar en ..."
+        }
+      ]
+    },
+    {
+      "id": "emp_15",
+      "nombre": "Malena",
+      "apellido": "Campos",
+      "avatar": "https://dummyimage.com/991x167",
+      "email": "cobossonia@example.org",
+      "rol": "Scrum Master",
+      "equipos": [
+        "Equipo_2",
+        "EquipoExtra_5"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": [
+        {
+          "id_empleado": "emp_16",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_22",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_14",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_37",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No colabora en las tareas del equipo...."
+        },
+        {
+          "id_empleado": "emp_19",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Evita asumir responsabilidades durante l..."
+        }
+      ]
+    },
+    {
+      "id": "emp_16",
+      "nombre": "Andrés",
+      "apellido": "Gracia",
+      "avatar": "https://dummyimage.com/902x370",
+      "email": "belennieto@example.net",
+      "rol": "Product Owner",
+      "equipos": [
+        "Equipo_2"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": [
+        {
+          "id_empleado": "emp_22",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_17",
+      "nombre": "Lisandro",
+      "apellido": "Sola",
+      "avatar": "https://placekitten.com/923/777",
+      "email": "cgalan@example.com",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_2",
+        "EquipoExtra_5"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": [
+        {
+          "id_empleado": "emp_19",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_22",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Evita asumir responsabilidades durante l..."
+        },
+        {
+          "id_empleado": "emp_29",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Realiza insinuaciones fuera de lugar en ..."
+        }
+      ]
+    },
+    {
+      "id": "emp_18",
+      "nombre": "Ismael",
+      "apellido": "Matas",
+      "avatar": "https://placekitten.com/129/866",
+      "email": "noeliamariscal@example.com",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_2",
+        "EquipoExtra_3"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": [
+        {
+          "id_empleado": "emp_19",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_13",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_19",
+      "nombre": "Nazaret",
+      "apellido": "Rojas",
+      "avatar": "https://picsum.photos/58/489",
+      "email": "gcueto@example.net",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_2",
+        "EquipoExtra_1"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": [
+        {
+          "id_empleado": "emp_22",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_32",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_20",
+      "nombre": "Maxi",
+      "apellido": "Girón",
+      "avatar": "https://dummyimage.com/936x150",
+      "email": "alfredo57@example.net",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_2"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": [
+        {
+          "id_empleado": "emp_22",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_14",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Realiza insinuaciones fuera de lugar en ..."
+        },
+        {
+          "id_empleado": "emp_15",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No colabora en las tareas del equipo...."
+        }
+      ]
+    },
+    {
+      "id": "emp_21",
+      "nombre": "Aureliano",
+      "apellido": "Castro",
+      "avatar": "https://placekitten.com/76/457",
+      "email": "zcasas@example.com",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_2",
+        "EquipoExtra_2"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": [
+        {
+          "id_empleado": "emp_22",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_28",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Realiza insinuaciones fuera de lugar en ..."
+        }
+      ]
+    },
+    {
+      "id": "emp_22",
+      "nombre": "Nico",
+      "apellido": "Llamas",
+      "avatar": "https://picsum.photos/314/1015",
+      "email": "rafaelsobrino@example.org",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_2",
+        "EquipoExtra_4"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": [
+        {
+          "id_empleado": "emp_23",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_8",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_23",
+      "nombre": "Rosalía",
+      "apellido": "Lasa",
+      "avatar": "https://placekitten.com/478/440",
+      "email": "begona20@example.org",
+      "rol": "UX Designer",
+      "equipos": [
+        "Equipo_2"
+      ],
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "departamento": "Depto_2",
+      "relaciones": []
+    },
+    {
+      "id": "emp_24",
+      "nombre": "Adelardo",
+      "apellido": "Daza",
+      "avatar": "https://placekitten.com/133/512",
+      "email": "martinblanca@example.net",
+      "rol": "Scrum Master",
+      "equipos": [
+        "Equipo_3"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": [
+        {
+          "id_empleado": "emp_26",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_31",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_27",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - El PO modifica prioridades sin consultar..."
+        },
+        {
+          "id_empleado": "emp_35",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No informa los avances en las dailys...."
+        }
+      ]
+    },
+    {
+      "id": "emp_25",
+      "nombre": "Loreto",
+      "apellido": "Rodriguez",
+      "avatar": "https://placekitten.com/535/259",
+      "email": "rufinaplaza@example.org",
+      "rol": "Product Owner",
+      "equipos": [
+        "Equipo_3",
+        "EquipoExtra_2"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": [
+        {
+          "id_empleado": "emp_26",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_34",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_38",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Cambia decisiones sin consultar al equip..."
+        }
+      ]
+    },
+    {
+      "id": "emp_26",
+      "nombre": "Guadalupe",
+      "apellido": "Villar",
+      "avatar": "https://placekitten.com/8/322",
+      "email": "isabellorenzo@example.org",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_3",
+        "EquipoExtra_2"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": [
+        {
+          "id_empleado": "emp_27",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_30",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_32",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_27",
+      "nombre": "Eduardo",
+      "apellido": "Cueto",
+      "avatar": "https://dummyimage.com/592x261",
+      "email": "manuelita76@example.org",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_3"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": [
+        {
+          "id_empleado": "emp_43",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No se respetan los principios ágiles en ..."
+        }
+      ]
+    },
+    {
+      "id": "emp_28",
+      "nombre": "Félix",
+      "apellido": "Benavente",
+      "avatar": "https://picsum.photos/825/901",
+      "email": "kneira@example.net",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_3",
+        "EquipoExtra_1"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": []
+    },
+    {
+      "id": "emp_29",
+      "nombre": "Luisina",
+      "apellido": "Aranda",
+      "avatar": "https://picsum.photos/892/774",
+      "email": "hernancueto@example.com",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_3",
+        "EquipoExtra_1"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": [
+        {
+          "id_empleado": "emp_31",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_32",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_14",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Existe un trato preferencial hacia un gr..."
+        }
+      ]
+    },
+    {
+      "id": "emp_30",
+      "nombre": "Mohamed",
+      "apellido": "Jurado",
+      "avatar": "https://picsum.photos/510/908",
+      "email": "harroyo@example.org",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_3"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": []
+    },
+    {
+      "id": "emp_31",
+      "nombre": "Concha",
+      "apellido": "Tormo",
+      "avatar": "https://dummyimage.com/118x559",
+      "email": "abelibanez@example.org",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_3"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": [
+        {
+          "id_empleado": "emp_32",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_47",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No se respetan los principios ágiles en ..."
+        }
+      ]
+    },
+    {
+      "id": "emp_32",
+      "nombre": "Otilia",
+      "apellido": "Abellán",
+      "avatar": "https://placekitten.com/229/726",
+      "email": "elias74@example.org",
+      "rol": "UX Designer",
+      "equipos": [
+        "Equipo_3",
+        "EquipoExtra_1"
+      ],
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "departamento": "Depto_3",
+      "relaciones": [
+        {
+          "id_empleado": "emp_50",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - El Scrum Master impone decisiones sin co..."
+        }
+      ]
+    },
+    {
+      "id": "emp_33",
+      "nombre": "Delfina",
+      "apellido": "Noguera",
+      "avatar": "https://picsum.photos/336/647",
+      "email": "lunaestela@example.com",
+      "rol": "Scrum Master",
+      "equipos": [
+        "Equipo_4"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": []
+    },
+    {
+      "id": "emp_34",
+      "nombre": "Victorino",
+      "apellido": "Seco",
+      "avatar": "https://picsum.photos/398/129",
+      "email": "rufino92@example.com",
+      "rol": "Product Owner",
+      "equipos": [
+        "Equipo_4",
+        "EquipoExtra_2"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": [
+        {
+          "id_empleado": "emp_36",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_38",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_39",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_40",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_41",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_35",
+      "nombre": "Gaspar",
+      "apellido": "Pou",
+      "avatar": "https://placekitten.com/704/1004",
+      "email": "cverdugo@example.net",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_4",
+        "EquipoExtra_4"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": [
+        {
+          "id_empleado": "emp_37",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_36",
+      "nombre": "Albert",
+      "apellido": "Arroyo",
+      "avatar": "https://placekitten.com/561/21",
+      "email": "florinda66@example.net",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_4"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": [
+        {
+          "id_empleado": "emp_41",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_18",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Hace comentarios inapropiados frente al ..."
+        },
+        {
+          "id_empleado": "emp_29",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No se reconocen mis aportes, solo los de..."
+        }
+      ]
+    },
+    {
+      "id": "emp_37",
+      "nombre": "Agapito",
+      "apellido": "Saldaña",
+      "avatar": "https://placekitten.com/965/5",
+      "email": "hdieguez@example.org",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_4",
+        "EquipoExtra_4"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": [
+        {
+          "id_empleado": "emp_50",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_5",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No responde los mensajes en los canales ..."
+        }
+      ]
+    },
+    {
+      "id": "emp_38",
+      "nombre": "Amelia",
+      "apellido": "Sedano",
+      "avatar": "https://picsum.photos/392/982",
+      "email": "anselma77@example.org",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_4"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": [
+        {
+          "id_empleado": "emp_40",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_42",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - No informa los avances en las dailys...."
+        }
+      ]
+    },
+    {
+      "id": "emp_39",
+      "nombre": "Ángela",
+      "apellido": "Aznar",
+      "avatar": "https://dummyimage.com/44x856",
+      "email": "canovasflorencio@example.com",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_4"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": [
+        {
+          "id_empleado": "emp_40",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Se dirige a mí con tono agresivo constan..."
+        }
+      ]
+    },
+    {
+      "id": "emp_40",
+      "nombre": "Carolina",
+      "apellido": "Donaire",
+      "avatar": "https://dummyimage.com/792x712",
+      "email": "ntejada@example.com",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_4"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": [
+        {
+          "id_empleado": "emp_41",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_41",
+      "nombre": "Sabas",
+      "apellido": "Espinosa",
+      "avatar": "https://placekitten.com/453/818",
+      "email": "marciapombo@example.net",
+      "rol": "UX Designer",
+      "equipos": [
+        "Equipo_4"
+      ],
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "departamento": "Depto_4",
+      "relaciones": []
+    },
+    {
+      "id": "emp_42",
+      "nombre": "Hilario",
+      "apellido": "Ruiz",
+      "avatar": "https://picsum.photos/559/577",
+      "email": "gilsimon@example.org",
+      "rol": "Scrum Master",
+      "equipos": [
+        "Equipo_5"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": [
+        {
+          "id_empleado": "emp_45",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_47",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_43",
+      "nombre": "Geraldo",
+      "apellido": "Fuster",
+      "avatar": "https://picsum.photos/176/693",
+      "email": "ariadnavalencia@example.org",
+      "rol": "Product Owner",
+      "equipos": [
+        "Equipo_5",
+        "EquipoExtra_1"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": [
+        {
+          "id_empleado": "emp_46",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_44",
+      "nombre": "Vilma",
+      "apellido": "Aller",
+      "avatar": "https://dummyimage.com/898x823",
+      "email": "rosalialloret@example.net",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_5",
+        "EquipoExtra_5"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": [
+        {
+          "id_empleado": "emp_45",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_49",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_7",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_45",
+      "nombre": "Andrea",
+      "apellido": "Cano",
+      "avatar": "https://dummyimage.com/114x515",
+      "email": "brodrigo@example.org",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_5"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": [
+        {
+          "id_empleado": "emp_47",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_49",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_21",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - El Scrum Master impone decisiones sin co..."
+        }
+      ]
+    },
+    {
+      "id": "emp_46",
+      "nombre": "Diego",
+      "apellido": "Múgica",
+      "avatar": "https://dummyimage.com/603x637",
+      "email": "nvillena@example.net",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_5"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": []
+    },
+    {
+      "id": "emp_47",
+      "nombre": "Perlita",
+      "apellido": "Ferrández",
+      "avatar": "https://dummyimage.com/53x634",
+      "email": "garciaaurora@example.com",
+      "rol": "Desarrollador",
+      "equipos": [
+        "Equipo_5"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": [
+        {
+          "id_empleado": "emp_49",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        },
+        {
+          "id_empleado": "emp_45",
+          "tipo_relacion": "mala_relacion: queja por 'Acoso' - Existe un trato preferencial hacia un gr..."
+        }
+      ]
+    },
+    {
+      "id": "emp_48",
+      "nombre": "Patricia",
+      "apellido": "Blanch",
+      "avatar": "https://picsum.photos/209/944",
+      "email": "bustosjuan-bautista@example.org",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_5"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": [
+        {
+          "id_empleado": "emp_49",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_49",
+      "nombre": "Eutropio",
+      "apellido": "Villanueva",
+      "avatar": "https://picsum.photos/97/634",
+      "email": "vguijarro@example.org",
+      "rol": "Tester",
+      "equipos": [
+        "Equipo_5"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": [
+        {
+          "id_empleado": "emp_50",
+          "tipo_relacion": "Buena relación, trabajaron bien juntos en el equipo."
+        }
+      ]
+    },
+    {
+      "id": "emp_50",
+      "nombre": "Macaria",
+      "apellido": "Guijarro",
+      "avatar": "https://dummyimage.com/32x700",
+      "email": "bernabe73@example.com",
+      "rol": "UX Designer",
+      "equipos": [
+        "Equipo_5",
+        "EquipoExtra_4"
+      ],
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "departamento": "Depto_5",
+      "relaciones": []
+    }
+  ],
+  "equipos": [
+    {
+      "id": "Equipo_1",
+      "nombre": "Equipo 1",
+      "miembros": [
+        "emp_6",
+        "emp_7",
+        "emp_8",
+        "emp_9",
+        "emp_10",
+        "emp_11",
+        "emp_12",
+        "emp_13",
+        "emp_14"
+      ],
+      "lider": "emp_6",
+      "proyectos": [
+        "Proyecto_1"
+      ],
+      "activo": true,
+      "fechaCreacion": "2025-06-05T13:07:17.477238"
+    },
+    {
+      "id": "Equipo_2",
+      "nombre": "Equipo 2",
+      "miembros": [
+        "emp_15",
+        "emp_16",
+        "emp_17",
+        "emp_18",
+        "emp_19",
+        "emp_20",
+        "emp_21",
+        "emp_22",
+        "emp_23"
+      ],
+      "lider": "emp_15",
+      "proyectos": [
+        "Proyecto_2"
+      ],
+      "activo": true,
+      "fechaCreacion": "2025-06-05T13:07:17.477238"
+    },
+    {
+      "id": "Equipo_3",
+      "nombre": "Equipo 3",
+      "miembros": [
+        "emp_24",
+        "emp_25",
+        "emp_26",
+        "emp_27",
+        "emp_28",
+        "emp_29",
+        "emp_30",
+        "emp_31",
+        "emp_32"
+      ],
+      "lider": "emp_24",
+      "proyectos": [
+        "Proyecto_3"
+      ],
+      "activo": true,
+      "fechaCreacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "Equipo_4",
+      "nombre": "Equipo 4",
+      "miembros": [
+        "emp_33",
+        "emp_34",
+        "emp_35",
+        "emp_36",
+        "emp_37",
+        "emp_38",
+        "emp_39",
+        "emp_40",
+        "emp_41"
+      ],
+      "lider": "emp_33",
+      "proyectos": [
+        "Proyecto_4"
+      ],
+      "activo": true,
+      "fechaCreacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "Equipo_5",
+      "nombre": "Equipo 5",
+      "miembros": [
+        "emp_42",
+        "emp_43",
+        "emp_44",
+        "emp_45",
+        "emp_46",
+        "emp_47",
+        "emp_48",
+        "emp_49",
+        "emp_50"
+      ],
+      "lider": "emp_42",
+      "proyectos": [
+        "Proyecto_5"
+      ],
+      "activo": true,
+      "fechaCreacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "EquipoExtra_1",
+      "nombre": "Equipo Extra 1",
+      "miembros": [
+        "emp_19",
+        "emp_29",
+        "emp_32",
+        "emp_28",
+        "emp_43"
+      ],
+      "lider": "emp_19",
+      "proyectos": [],
+      "activo": false,
+      "fechaCreacion": "2024-06-05T13:07:17.478408"
+    },
+    {
+      "id": "EquipoExtra_2",
+      "nombre": "Equipo Extra 2",
+      "miembros": [
+        "emp_11",
+        "emp_25",
+        "emp_21",
+        "emp_26",
+        "emp_34"
+      ],
+      "lider": "emp_11",
+      "proyectos": [],
+      "activo": false,
+      "fechaCreacion": "2024-06-05T13:07:17.478408"
+    },
+    {
+      "id": "EquipoExtra_3",
+      "nombre": "Equipo Extra 3",
+      "miembros": [
+        "emp_18",
+        "emp_9",
+        "emp_6",
+        "emp_13",
+        "emp_12"
+      ],
+      "lider": "emp_18",
+      "proyectos": [],
+      "activo": false,
+      "fechaCreacion": "2024-06-05T13:07:17.478408"
+    },
+    {
+      "id": "EquipoExtra_4",
+      "nombre": "Equipo Extra 4",
+      "miembros": [
+        "emp_37",
+        "emp_22",
+        "emp_50",
+        "emp_35",
+        "emp_8"
+      ],
+      "lider": "emp_37",
+      "proyectos": [],
+      "activo": false,
+      "fechaCreacion": "2024-06-05T13:07:17.478408"
+    },
+    {
+      "id": "EquipoExtra_5",
+      "nombre": "Equipo Extra 5",
+      "miembros": [
+        "emp_15",
+        "emp_14",
+        "emp_44",
+        "emp_17",
+        "emp_7"
+      ],
+      "lider": "emp_15",
+      "proyectos": [],
+      "activo": false,
+      "fechaCreacion": "2024-06-05T13:07:17.478408"
+    }
+  ],
+  "quejas": [
+    {
+      "id": "q_1",
+      "remitente": "emp_17",
+      "destinatario": "emp_22",
+      "texto": "Evita asumir responsabilidades durante los sprints.",
+      "tipo": "Falta de colaboración",
+      "emociones": [
+        "desánimo",
+        "frustración"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_2",
+      "remitente": "emp_24",
+      "destinatario": "emp_27",
+      "texto": "El PO modifica prioridades sin consultar a nadie.",
+      "tipo": "Problemas de liderazgo",
+      "emociones": [
+        "desmotivación",
+        "tensión"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_3",
+      "remitente": "emp_20",
+      "destinatario": "emp_14",
+      "texto": "Realiza insinuaciones fuera de lugar en el trabajo.",
+      "tipo": "Acoso",
+      "emociones": [
+        "incomodidad",
+        "enojo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_4",
+      "remitente": "emp_2",
+      "destinatario": "emp_24",
+      "texto": "No informa los avances en las dailys.",
+      "tipo": "Falta de comunicación",
+      "emociones": [
+        "confusión",
+        "molestia"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_5",
+      "remitente": "emp_20",
+      "destinatario": "emp_15",
+      "texto": "No colabora en las tareas del equipo.",
+      "tipo": "Falta de colaboración",
+      "emociones": [
+        "frustración",
+        "desánimo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_6",
+      "remitente": "emp_14",
+      "destinatario": "emp_7",
+      "texto": "Realiza insinuaciones fuera de lugar en el trabajo.",
+      "tipo": "Acoso",
+      "emociones": [
+        "enojo",
+        "miedo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_7",
+      "remitente": "emp_32",
+      "destinatario": "emp_50",
+      "texto": "El Scrum Master impone decisiones sin consenso.",
+      "tipo": "Problemas de liderazgo",
+      "emociones": [
+        "tensión",
+        "desmotivación"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_8",
+      "remitente": "emp_11",
+      "destinatario": "emp_9",
+      "texto": "El PO modifica prioridades sin consultar a nadie.",
+      "tipo": "Problemas de liderazgo",
+      "emociones": [
+        "tensión",
+        "desmotivación"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_9",
+      "remitente": "emp_15",
+      "destinatario": "emp_37",
+      "texto": "No colabora en las tareas del equipo.",
+      "tipo": "Falta de colaboración",
+      "emociones": [
+        "frustración",
+        "desánimo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_10",
+      "remitente": "emp_36",
+      "destinatario": "emp_18",
+      "texto": "Hace comentarios inapropiados frente al equipo.",
+      "tipo": "Acoso",
+      "emociones": [
+        "miedo",
+        "enojo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_11",
+      "remitente": "emp_39",
+      "destinatario": "emp_40",
+      "texto": "Se dirige a mí con tono agresivo constantemente.",
+      "tipo": "Acoso",
+      "emociones": [
+        "miedo",
+        "enojo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_12",
+      "remitente": "emp_31",
+      "destinatario": "emp_47",
+      "texto": "No se respetan los principios ágiles en el equipo.",
+      "tipo": "Problemas de liderazgo",
+      "emociones": [
+        "desmotivación",
+        "tensión"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_13",
+      "remitente": "emp_5",
+      "destinatario": "emp_47",
+      "texto": "Cambia decisiones sin consultar al equipo.",
+      "tipo": "Falta de comunicación",
+      "emociones": [
+        "molestia",
+        "confusión"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_14",
+      "remitente": "emp_29",
+      "destinatario": "emp_14",
+      "texto": "Existe un trato preferencial hacia un grupo reducido.",
+      "tipo": "Favoritismo",
+      "emociones": [
+        "tristeza",
+        "resentimiento"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_15",
+      "remitente": "emp_36",
+      "destinatario": "emp_29",
+      "texto": "No se reconocen mis aportes, solo los del mismo compañero.",
+      "tipo": "Favoritismo",
+      "emociones": [
+        "resentimiento",
+        "tristeza"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_16",
+      "remitente": "emp_25",
+      "destinatario": "emp_38",
+      "texto": "Cambia decisiones sin consultar al equipo.",
+      "tipo": "Falta de comunicación",
+      "emociones": [
+        "confusión",
+        "molestia"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_17",
+      "remitente": "emp_38",
+      "destinatario": "emp_42",
+      "texto": "No informa los avances en las dailys.",
+      "tipo": "Falta de comunicación",
+      "emociones": [
+        "confusión",
+        "molestia"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_18",
+      "remitente": "emp_47",
+      "destinatario": "emp_45",
+      "texto": "Existe un trato preferencial hacia un grupo reducido.",
+      "tipo": "Favoritismo",
+      "emociones": [
+        "resentimiento",
+        "tristeza"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_19",
+      "remitente": "emp_17",
+      "destinatario": "emp_29",
+      "texto": "Realiza insinuaciones fuera de lugar en el trabajo.",
+      "tipo": "Acoso",
+      "emociones": [
+        "incomodidad",
+        "miedo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_20",
+      "remitente": "emp_24",
+      "destinatario": "emp_35",
+      "texto": "No informa los avances en las dailys.",
+      "tipo": "Falta de comunicación",
+      "emociones": [
+        "confusión",
+        "molestia"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_21",
+      "remitente": "emp_45",
+      "destinatario": "emp_21",
+      "texto": "El Scrum Master impone decisiones sin consenso.",
+      "tipo": "Problemas de liderazgo",
+      "emociones": [
+        "tensión",
+        "desmotivación"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_22",
+      "remitente": "emp_15",
+      "destinatario": "emp_19",
+      "texto": "Evita asumir responsabilidades durante los sprints.",
+      "tipo": "Falta de colaboración",
+      "emociones": [
+        "desánimo",
+        "frustración"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_23",
+      "remitente": "emp_37",
+      "destinatario": "emp_5",
+      "texto": "No responde los mensajes en los canales oficiales.",
+      "tipo": "Falta de colaboración",
+      "emociones": [
+        "frustración",
+        "desánimo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_24",
+      "remitente": "emp_27",
+      "destinatario": "emp_43",
+      "texto": "No se respetan los principios ágiles en el equipo.",
+      "tipo": "Problemas de liderazgo",
+      "emociones": [
+        "desmotivación",
+        "tensión"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    },
+    {
+      "id": "q_25",
+      "remitente": "emp_21",
+      "destinatario": "emp_28",
+      "texto": "Realiza insinuaciones fuera de lugar en el trabajo.",
+      "tipo": "Acoso",
+      "emociones": [
+        "incomodidad",
+        "miedo"
+      ],
+      "nombres_mencionados": [],
+      "conflictos": [],
+      "fecha_creacion": "2025-06-05T13:07:17.478408"
+    }
+  ]
+}

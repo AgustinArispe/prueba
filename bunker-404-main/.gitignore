@@ -1,0 +1,11 @@
+
+#Archivos binarios
+__pycache__/
+*.py[cod]
+
+# Firebase credentials
+backend/config/firebase-credentials-*.json
+
+venv/
+.env
+node_modules/

@@ -1,0 +1,79 @@
+{
+    "equipos": [
+        {
+            "id": "IDDaQFdsOflnzXPM7ZvG",
+            "nombre": "RRHH",
+            "lider": "Javiera Rocamora",
+            "proyectos": [
+                "CloudMatrixNext"
+            ],
+            "activo": true,
+            "fechaCreacion": "2024-12-26T14:40:41.501109"
+        },
+        {
+            "id": "xTprlbMOzAVPMxpKFCXc",
+            "nombre": "Equipo_1",
+            "lider": "Amado Gomila",
+            "proyectos": [
+                "QuantumCore360"
+            ],
+            "activo": true,
+            "fechaCreacion": "2020-05-10T03:41:54.323428"
+        },
+        {
+            "id": "ebF9Dr7BJgDhDhsNdEiO",
+            "nombre": "Equipo_2",
+            "lider": "Pío Cánovas",
+            "proyectos": [
+                "AIVision360"
+            ],
+            "activo": true,
+            "fechaCreacion": "2021-01-26T23:33:53.494419"
+        },
+        {
+            "id": "bzZMlrFUqqQ7QOtBEvpM",
+            "nombre": "Equipo_3",
+            "lider": "Manu Piquer",
+            "proyectos": [
+                "BioVisionOne",
+                "AIVision",
+                "BioGridX"
+            ],
+            "activo": true,
+            "fechaCreacion": "2023-06-09T14:40:27.620802"
+        },
+        {
+            "id": "eJb4lOmBPXL6OjnBw540",
+            "nombre": "Equipo_4",
+            "lider": "Mayte Lara",
+            "proyectos": [
+                "AILinkX",
+                "BioMatrixPro"
+            ],
+            "activo": true,
+            "fechaCreacion": "2024-12-03T08:24:55.545801"
+        },
+        {
+            "id": "sGC3FqBpWZvizs3BvrtW",
+            "nombre": "Equipo_5",
+            "lider": "Manu Zaragoza",
+            "proyectos": [
+                "CloudCoreNext",
+                "AIGridPro",
+                "CyberGridNext"
+            ],
+            "activo": true,
+            "fechaCreacion": "2023-03-28T12:24:35.337234"
+        },
+        {
+            "id": "a8E1VrVeqIRtQxudonlh",
+            "nombre": "NaranjaMecanica",
+            "lider": "Robertino",
+            "proyectos": [
+                 "ClonDesarrollador"
+            ],
+            "activo": true,
+            "fechaCreacion": "2025-06-25T17:36:35.264000Z"
+        }
+    ]
+}

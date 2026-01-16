@@ -1,0 +1,3 @@
+[submodule "frontend/src/app/shared-frontend"]
+	path = frontend/src/app/shared-frontend
+	url = https://github.com/Ingenieria-de-Software-2025-UNICEN/shared-frontend.git

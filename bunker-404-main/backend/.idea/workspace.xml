@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="402121dc-c2bf-4955-a92b-6bbdf6ce6dd3" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/app/(pages)/(with_header_footer)/(recursos_humanos)/quejas/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/app/(pages)/(with_header_footer)/(recursos_humanos)/quejas/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/app/ui/grafo_quejas/controller/g6_graph_controller.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/app/ui/grafo_quejas/controller/g6_graph_controller.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/app/ui/grafo_quejas/controller/handler_data.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/app/ui/grafo_quejas/controller/handler_data.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/app/ui/grafo_quejas/controller/types.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/app/ui/grafo_quejas/controller/types.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/app/ui/grafo_quejas/grafo_dialog_nodos.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/app/ui/grafo_quejas/grafo_dialog_nodos.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/lib/actions/perfiles/get/get_empleados_action.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/lib/actions/perfiles/get/get_empleados_action.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/lib/actions/perfiles/id/get/get_empleado_base_action.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/lib/actions/perfiles/id/get/get_empleado_base_action.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/lib/actions/quejas/get/get_quejas_actions.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/lib/actions/quejas/get/get_quejas_actions.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/lib/config/permission.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/lib/config/permission.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/lib/definitions/Empleado.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/lib/definitions/Empleado.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/lib/definitions/definitions.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/lib/definitions/definitions.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend/src/lib/utils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend/src/lib/utils.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2wuXBoCCCQMc2eHdHkH7Szm0rs4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.cargar_datos_empleados.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cargar_datos_relaciones_empleados.executor&quot;: &quot;Run&quot;,
+    &quot;Python.empleados.executor&quot;: &quot;Run&quot;,
+    &quot;Python.equipos.executor&quot;: &quot;Run&quot;,
+    &quot;Python.generar_emociones.executor&quot;: &quot;Run&quot;,
+    &quot;Python.generar_empleados_base.executor&quot;: &quot;Run&quot;,
+    &quot;Python.generar_quejas_base.executor&quot;: &quot;Run&quot;,
+    &quot;Python.generar_relaciones_base.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.quejas.executor&quot;: &quot;Run&quot;,
+    &quot;Python.relaciones.executor&quot;: &quot;Run&quot;,
+    &quot;Python.uvicorn main:app --reload.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Shell Script.Unnamed.executor&quot;: &quot;Run&quot;,
+    &quot;Shell Script.run.executor&quot;: &quot;Run&quot;,
+    &quot;Shell Script.source.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;fix/corregir__quejas&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/agustin/Proyectos/Github/bunker-404/backend/model&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/model" />
+      <recent name="$PROJECT_DIR$/services" />
+      <recent name="$PROJECT_DIR$/controllers" />
+      <recent name="$PROJECT_DIR$/data/cargar_datos" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/data" />
+      <recent name="$PROJECT_DIR$/data/generator" />
+      <recent name="$PROJECT_DIR$/data/data_generated/empleados" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/services" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-PY-251.23774.444" />
+        <option value="bundled-python-sdk-890ed5b35930-d9c5bdb153f4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.23774.444" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="402121dc-c2bf-4955-a92b-6bbdf6ce6dd3" name="Changes" comment="" />
+      <created>1746892301021</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1746892301021</updated>
+      <workItem from="1746892303845" duration="548000" />
+      <workItem from="1748018884481" duration="11000" />
+      <workItem from="1748020348280" duration="1839000" />
+      <workItem from="1748202021302" duration="17000" />
+      <workItem from="1748202372628" duration="606000" />
+      <workItem from="1748641901742" duration="4556000" />
+      <workItem from="1749242984780" duration="147000" />
+      <workItem from="1749310427162" duration="2000" />
+      <workItem from="1749310515267" duration="1111000" />
+      <workItem from="1749473978305" duration="212000" />
+      <workItem from="1749486667069" duration="1532000" />
+      <workItem from="1749499677071" duration="12139000" />
+      <workItem from="1749670744951" duration="6188000" />
+      <workItem from="1749743691771" duration="1984000" />
+      <workItem from="1749746645476" duration="1262000" />
+      <workItem from="1749751988073" duration="3934000" />
+      <workItem from="1749779350835" duration="1652000" />
+      <workItem from="1749824330557" duration="1156000" />
+      <workItem from="1749910791186" duration="1451000" />
+      <workItem from="1749919976165" duration="840000" />
+      <workItem from="1749936067598" duration="2501000" />
+      <workItem from="1750005402459" duration="5108000" />
+      <workItem from="1750184556363" duration="613000" />
+      <workItem from="1750289210344" duration="859000" />
+      <workItem from="1750291368953" duration="1275000" />
+      <workItem from="1750344338248" duration="11053000" />
+      <workItem from="1750432833642" duration="79000" />
+      <workItem from="1750634185018" duration="6456000" />
+      <workItem from="1750645245196" duration="2157000" />
+      <workItem from="1750677516354" duration="2284000" />
+      <workItem from="1750695120590" duration="1821000" />
+      <workItem from="1750796702800" duration="11032000" />
+      <workItem from="1750875246006" duration="5311000" />
+      <workItem from="1750972642220" duration="9632000" />
+      <workItem from="1751055641627" duration="4579000" />
+      <workItem from="1751125518836" duration="9279000" />
+      <workItem from="1751205625403" duration="4716000" />
+      <workItem from="1751211386791" duration="168000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/services/QuejaFS.py</url>
+          <line>47</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+      <default-breakpoints>
+        <breakpoint type="python-exception">
+          <properties notifyOnTerminate="true" exception="BaseException">
+            <option name="notifyOnTerminate" value="true" />
+          </properties>
+        </breakpoint>
+      </default-breakpoints>
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="PythonConfigurationType">
+        <watch expression="texto_queja_elegido" />
+      </configuration>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="49">
+        <watch expression="texto_queja_elegido" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="33">
+        <watch expression="texto_queja_elegido" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="47">
+        <watch expression="empleado.id" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="51">
+        <watch expression="emociones_detectadas" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="53">
+        <watch expression="str(fake.date_this_year())" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="48">
+        <watch expression="relacion.id_empleado" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="52">
+        <watch expression="[empleado.nombre]" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="50">
+        <watch expression="categoria_keys_elegida" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="33">
+        <watch expression="quejas_existentes" />
+      </inline-watch>
+      <inline-watch fileUrl="file://$PROJECT_DIR$/data/generator/generar_quejas_base.py" line="38">
+        <watch expression="categoria_keys_elegida" />
+      </inline-watch>
+    </watches-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/backend$quejas.coverage" NAME="quejas Coverage Results" MODIFIED="1750548063597" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generator/requests" />
+    <SUITE FILE_PATH="coverage/backend$relaciones.coverage" NAME="relaciones Coverage Results" MODIFIED="1750547923286" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generator/requests" />
+    <SUITE FILE_PATH="coverage/backend$cargar_datos_relaciones_empleados.coverage" NAME="cargar_datos_relaciones_empleados Coverage Results" MODIFIED="1750203341095" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data" />
+    <SUITE FILE_PATH="coverage/backend$equipos.coverage" NAME="equipos Coverage Results" MODIFIED="1750545871955" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generator/requests" />
+    <SUITE FILE_PATH="coverage/backend$generar_quejas_base.coverage" NAME="generar_quejas_base Coverage Results" MODIFIED="1750541858744" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generator" />
+    <SUITE FILE_PATH="coverage/backend$uvicorn_main_app___reload.coverage" NAME="uvicorn main:app --reload Coverage Results" MODIFIED="1750976187214" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/backend$generar_empleados_base.coverage" NAME="generar_empleados_base Coverage Results" MODIFIED="1750525578828" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generator/empleados" />
+    <SUITE FILE_PATH="coverage/backend$empleados.coverage" NAME="empleados Coverage Results" MODIFIED="1750547899315" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generator/requests" />
+    <SUITE FILE_PATH="coverage/backend$main.coverage" NAME="main Coverage Results" MODIFIED="1750976130343" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/backend$cargar_datos_empleados.coverage" NAME="cargar_datos_empleados Coverage Results" MODIFIED="1750196884162" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/cargar_datos" />
+    <SUITE FILE_PATH="coverage/backend$generar_emociones.coverage" NAME="generar_relaciones_base Coverage Results" MODIFIED="1750530270810" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/data/generator/empleados" />
+  </component>
+</project>
